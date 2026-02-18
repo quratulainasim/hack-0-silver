@@ -1,0 +1,76 @@
+# Ignore MCP configuration with real credentials
+mcp.json
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Ignore environment variables
+.env
+.env.local
+.env.*.local
+
+# Ignore API keys and secrets
+secrets/
+credentials/
+*.key
+*.pem
+*.p12
+
+# Ignore logs
+*.log
+logs/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore temporary files
+tmp/
+temp/
+*.tmp
+
+# Keep folder structure but ignore contents of certain folders
+# (except .gitkeep files)
+In_Progress/*
+!In_Progress/.gitkeep
+!In_Progress/*/
+
+# Keep the subfolders in In_Progress
+In_Progress/*/.gitkeep
+
+# Optionally ignore processed items (uncomment if desired)
+# Done/*
+# !Done/.gitkeep
+
+# Browser data and sessions (generated at runtime)
+.linkedin_browser_data/
+.whatsapp_browser_data/
+.whatsapp_session/
+
+# Demo and test files
+*demo*.py
+*demo*.bat
+*demo*.sh
+*DEMO*.md
+*VIDEO*.md
+
+# MCP configuration with credentials
+.claude/mcp_config.json
+mcp_config.json
+
+# Tracking files (generated at runtime)
+.linkedin_processed.json
+.whatsapp_processed.json
+*_processed.json

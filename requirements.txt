@@ -1,0 +1,24 @@
+# Multi-Agent Workflow System - Requirements
+# Python 3.10+
+
+# Core Dependencies
+playwright==1.40.0
+requests==2.31.0
+python-dotenv==1.0.0
+
+# Email Integration
+google-auth==2.25.2
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+
+# Data Processing
+pathlib2==2.3.7
+
+# Optional: For enhanced features
+# beautifulsoup4==4.12.2
+# lxml==4.9.3
+
+# Development Tools (optional)
+# pytest==7.4.3
+# black==23.12.1
+# flake8==6.1.0
